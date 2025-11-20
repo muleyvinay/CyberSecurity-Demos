@@ -1,0 +1,6 @@
+pynput
+dnspython
+scapy
+requests
+beautifulsoup4
+Pillow
