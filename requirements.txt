@@ -4,3 +4,5 @@ scapy
 requests
 beautifulsoup4
 Pillow
+pip-audit
+
